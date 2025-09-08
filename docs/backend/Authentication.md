@@ -1,0 +1,2 @@
+- if user exists fetch user data 
+	- else create new user

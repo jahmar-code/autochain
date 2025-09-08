@@ -1,0 +1,383 @@
+{
+  "main": {
+    "id": "529d6a12be6ad5af",
+    "type": "split",
+    "children": [
+      {
+        "id": "4daaec8b440dec1a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84d52d5e12764302",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2024-11-04.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2024-11-04"
+            }
+          },
+          {
+            "id": "695953b577e9d372",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2024-11-17.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2024-11-17"
+            }
+          },
+          {
+            "id": "851db3cc4d38436d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Project Feasibility and Guidelines NEW.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Project Feasibility and Guidelines NEW"
+            }
+          },
+          {
+            "id": "884678858addb012",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2024-11-17.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2024-11-17"
+            }
+          },
+          {
+            "id": "f7eeed1bff882c4b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2024-11-18.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2024-11-18"
+            }
+          },
+          {
+            "id": "c84db5a14964f958",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Project Feasibility and Guidelines NEW.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Project Feasibility and Guidelines NEW"
+            }
+          },
+          {
+            "id": "1a13e0cfea246aa3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2024-11-18.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2024-11-18"
+            }
+          },
+          {
+            "id": "a9d31cf8b7268fc7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TODO.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TODO"
+            }
+          },
+          {
+            "id": "0ef68ffd5b4cef0c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2024-11-21.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2024-11-21"
+            }
+          },
+          {
+            "id": "1009a995d5dcc24a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TODO.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TODO"
+            }
+          },
+          {
+            "id": "ba495615c77cde38",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "o1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "o1"
+            }
+          },
+          {
+            "id": "6c94b37d92fdf79b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TODO.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TODO"
+            }
+          },
+          {
+            "id": "b83aae75759e3c6c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "426af2ee15f43fcf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "REPO -transcontroller.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "REPO -transcontroller"
+            }
+          }
+        ],
+        "currentTab": 13
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2f67e7c7d0a17047",
+    "type": "split",
+    "children": [
+      {
+        "id": "0a27d7d6fe190a58",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "659c80fefa3ad690",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2328aed33636a3eb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5cac84a1960c44ac",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 269.5
+  },
+  "right": {
+    "id": "59cca7d0b5259598",
+    "type": "split",
+    "children": [
+      {
+        "id": "89b360185ff4f300",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "64fa2409f24a96b3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "02695562fdb299d6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "43181e0a97e7e21e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f904370c86af01a5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "426af2ee15f43fcf",
+  "lastOpenFiles": [
+    "TODO.md",
+    "Untitled.md",
+    "2024-11-17.md",
+    "2024-11-18.md",
+    "2024-11-20.md",
+    "2024-11-21.md",
+    "2024-11-22.md",
+    "2024-11-23.md",
+    "o1.md",
+    "REPO.md",
+    "REPO -transcontroller.md",
+    "2024-10-31.md",
+    "2024-11-04.md",
+    "trash/postgres.md",
+    "trash/Coinbase Features.md",
+    "trash/Automating Transactions.md",
+    "trash/Project Feasibility and Guidelines NEW.md",
+    "trash/Connect to coinbase.md",
+    "trash/Implementation.md",
+    "trash/Implementation Roadmap NEW.md",
+    "trash",
+    "Coinbase controller.md",
+    "backend/backend class diagram.canvas",
+    "Untitled.canvas",
+    "roadmap.md",
+    "Frontend.md",
+    "2024-11-15.md",
+    "2024-11-10.md",
+    "backend/Transaction.md",
+    "Untitled 1.canvas",
+    "frontend",
+    "backend"
+  ]
+}
